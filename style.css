@@ -532,6 +532,64 @@ a.service-row:hover { border-bottom-color: rgba(63, 208, 197, .6); }
   padding: 4px 12px;
 }
 
+.badge-live {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: .2em;
+  color: #0f1b33;
+  background: var(--teal);
+  border: 1px solid var(--teal);
+  padding: 4px 12px;
+}
+
+/* ===== アプリ（リリース済み） ===== */
+.app-card {
+  border: 1px solid var(--line-card);
+  padding: 28px;
+  transition: border-color .18s ease;
+}
+.app-card:hover { border-color: rgba(63, 208, 197, .5); }
+.app-card-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.app-card-head .wip-icon { margin-bottom: 0; flex: none; }
+.app-card-head .wip-name { margin-bottom: 6px; }
+.app-desc {
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--ink-75);
+  margin: 0 0 20px;
+}
+.app-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.store-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  letter-spacing: .04em;
+  padding: 9px 16px;
+  border: 1px solid var(--teal-line);
+  color: var(--teal);
+  transition: border-color .18s ease, background .18s ease;
+}
+.store-link:hover {
+  border-color: var(--teal);
+  background: var(--teal-bg);
+}
+.store-link i { font-size: 15px; }
+.store-link--site { margin-left: auto; border-color: transparent; padding-left: 0; }
+.store-link--site .arrow { color: var(--teal); }
+@media (max-width: 600px) {
+  .store-link--site { margin-left: 0; }
+}
+
 /* ===== 08 SNS / 09 LAB ===== */
 .sns-grid {
   display: grid;
