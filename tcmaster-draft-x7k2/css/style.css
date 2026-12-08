@@ -382,6 +382,7 @@ hr { border: 0; border-top: 1px solid rgba(0,0,0,.15); margin: 1em 0; }
   text-align: center;
 }
 .apply__lead { font-weight: 700; font-size: 17px; }
+.apply__box .apply__terms { text-align: left; font-size: 14px; margin: 16px 0 20px; }
 .apply__stripe { display: flex; justify-content: center; margin: 8px 0 16px; }
 .apply__fallback { font-size: 14px; }
 .apply__qr-lead { font-size: 14px; color: var(--text-muted); margin: 20px 0 8px; }
