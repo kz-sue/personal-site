@@ -745,7 +745,8 @@ a.service-row:hover { border-bottom-color: rgba(63, 208, 197, .6); }
 }
 .foot-links {
   display: flex;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 8px 20px;
 }
 .foot-links a { color: var(--ink-40); }
 .foot-links a:hover { color: var(--teal); }
@@ -921,6 +922,7 @@ a.service-row:hover { border-bottom-color: rgba(63, 208, 197, .6); }
   letter-spacing: .08em;
   line-height: 1.5;
 }
+.legal-intro { margin: 0 0 8px; font-size: 14.5px; line-height: 1.9; color: var(--ink-75); }
 .legal-list {
   margin: 0;
   font-size: 14.5px;
