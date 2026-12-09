@@ -132,6 +132,8 @@ hr { border: 0; border-top: 1px solid rgba(0,0,0,.15); margin: 1em 0; }
 }
 .hero__meta li { padding: .25em 0; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
 .hero__meta-date { font-size: 18px; font-weight: 700; }
+.hero__meta-text { flex: 1 1 auto; min-width: 0; }
+.hero__meta-nowrap { white-space: nowrap; }
 .hero__meta-label {
   flex: 0 0 auto; font-size: 12px; font-weight: 700;
   background: #fff; color: var(--navy);
@@ -432,6 +434,7 @@ hr { border: 0; border-top: 1px solid rgba(0,0,0,.15); margin: 1em 0; }
 
 /* ---------- 追加：平日夜×4回 オンライン版 ---------- */
 .hero__meta-sub {
+  margin-left: .5em;
   font-size: 12px; font-weight: 700;
   background: var(--highlight); color: #050a30;
   border-radius: 4px; padding: 0 .5em; line-height: 1.8;
