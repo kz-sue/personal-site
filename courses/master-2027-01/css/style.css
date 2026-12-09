@@ -387,7 +387,7 @@ hr { border: 0; border-top: 1px solid rgba(0,0,0,.15); margin: 1em 0; }
 .apply__fallback { font-size: 14px; }
 .apply__qr-lead { font-size: 14px; color: var(--text-muted); margin: 20px 0 8px; }
 .apply__qr { margin: 0; }
-.apply__qr img { width: 200px; margin: 0 auto; background: #fff; border-radius: 6px; }
+.apply__qr img { width: 240px; margin: 0 auto; background: #fff; border-radius: 6px; }
 
 .closing { margin-top: 40px; }
 .closing__punch { font-size: 18px; text-align: center; margin-top: 1.2em; }
